@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3840" height="2160" viewBox="0 0 3840 2160">
+  <rect width="3840" height="2160" fill="#000003"/>
+  <defs>
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="rgba(34,136,255,0.025)"/>
+    </pattern>
+    <radialGradient id="vignette" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="transparent"/>
+      <stop offset="100%" stop-color="rgba(0,0,10,0.85)"/>
+    </radialGradient>
+    <radialGradient id="core" cx="50%" cy="40%" r="40%">
+      <stop offset="0%" stop-color="rgba(34,136,255,0.04)"/>
+      <stop offset="50%" stop-color="rgba(34,136,255,0.01)"/>
+      <stop offset="100%" stop-color="transparent"/>
+    </radialGradient>
+  </defs>
+  <rect width="3840" height="2160" fill="url(#core)"/>
+  <rect width="3840" height="2160" fill="url(#scanlines)"/>
+  <rect width="3840" height="2160" fill="url(#vignette)"/>
+  <!-- Stars -->
+  <g fill="#4488ff">
+    <circle cx="500" cy="300" r="2" opacity="0.6"/>
+    <circle cx="1200" cy="150" r="1.5" opacity="0.4"/>
+    <circle cx="2000" cy="400" r="3" opacity="0.7"/>
+    <circle cx="3000" cy="200" r="1" opacity="0.3"/>
+    <circle cx="3500" cy="500" r="2" opacity="0.5"/>
+    <circle cx="800" cy="700" r="1.5" opacity="0.4"/>
+    <circle cx="1500" cy="600" r="2.5" opacity="0.6"/>
+    <circle cx="2500" cy="800" r="1" opacity="0.3"/>
+    <circle cx="3200" cy="650" r="2" opacity="0.5"/>
+    <circle cx="400" cy="1200" r="1.5" opacity="0.4"/>
+    <circle cx="3400" cy="1000" r="2" opacity="0.5"/>
+    <circle cx="2800" cy="300" r="1" opacity="0.3"/>
+    <circle cx="700" cy="400" r="2" opacity="0.6"/>
+    <circle cx="1800" cy="250" r="1.5" opacity="0.4"/>
+    <circle cx="2200" cy="900" r="2" opacity="0.5"/>
+    <circle cx="1000" cy="1000" r="1" opacity="0.3"/>
+    <circle cx="1600" cy="850" r="2.5" opacity="0.7"/>
+    <circle cx="2900" cy="1100" r="1.5" opacity="0.4"/>
+    <circle cx="1100" cy="500" r="1" opacity="0.3"/>
+    <circle cx="2600" cy="450" r="2" opacity="0.5"/>
+  </g>
+  <!-- Bright stars -->
+  <g fill="#88ddff">
+    <circle cx="2000" cy="400" r="5" opacity="0.3"/>
+    <circle cx="1600" cy="850" r="4" opacity="0.2"/>
+    <circle cx="500" cy="300" r="3" opacity="0.2"/>
+    <circle cx="3000" cy="200" r="2" opacity="0.15"/>
+  </g>
+  <!-- Title -->
+  <g text-anchor="middle" font-family="'Playfair Display',Georgia,serif">
+    <text x="1920" y="1080" font-size="140" font-weight="900" fill="#b0c8f0" letter-spacing="4" opacity="0.8">XtrComSP</text>
+    <text x="1920" y="1200" font-size="22" fill="#4068a0" letter-spacing="12" font-family="'Courier New',monospace">STELLAR CLASSIFICATION</text>
+    <text x="1920" y="1260" font-size="16" fill="#1a2850" letter-spacing="6" font-family="'Courier New',monospace">TYPE: SP∞ · MAIN SEQUENCE</text>
+  </g>
+  <!-- Orbit ring -->
+  <ellipse cx="1920" cy="800" rx="300" ry="60" fill="none" stroke="rgba(68,136,255,0.08)" stroke-width="0.5"/>
+  <ellipse cx="1920" cy="800" rx="200" ry="40" fill="none" stroke="rgba(68,136,255,0.05)" stroke-width="0.5"/>
+</svg>
